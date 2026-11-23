@@ -70,3 +70,4 @@ $$I_D=\frac{1}{2}\mu C_{ox}\frac{W}{L}(2(V_{GS}-V_{T0})V_{DS}-\alpha V_{DS}^2)$$
 对应饱和区公式要使用 $\frac{\partial I}{\partial V_{DS}}=0$ 得到边界 $V_{DS}$ 所以可以写成如下表达式。
 
 $$I_D=\frac{1}{2}\mu C_{ox}\frac{W}{\alpha L}(V_{GS}-V_{T0})^2$$
+

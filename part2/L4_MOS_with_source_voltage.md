@@ -4,6 +4,10 @@
 
 <img src="./figures/L4_CMOS.jpg" width="90%">
 
+下图也表示NMOS, 因为衬底的p型硅对应于向外指
+
+<img src="./figures/L4_MOS_with_source_voltage_1.png" width="61.8%">
+
 ## MOS capacitor with a source
 
 <img src="./figures/L4_capacity_with_gs_grounded.jpg" width="90%">
@@ -24,7 +28,7 @@
 
 ## Threshold voltage with a substrate bias
 
-求解现在的 $V_T$ 其实不困难，我们从满足当前的平带条件为基准，施加电压 $V_G$ 的增加量等于氧化物两端的电压加上半导体耗尽区导致的电压。
+求解现在的 $V_T$ ，我们从满足当前的平带条件为基准，施加电压 $V_G$ 的增加量等于氧化物两端的电压加上半导体耗尽区导致的电压。
 
 <img src="./figures/L4_get_VT.jpg" width="70%">
 
@@ -61,6 +65,9 @@ $$V_T=V_{T0}+\frac{\sqrt{2q\varepsilon_{Si}N_A}}{C_{0x}}(\sqrt{2\phi_B-V_B}-\sqr
 
 通常我们会忽略体效应。观察图像，达到反型区的条件是： $V_G>V_{T0}+V_X$ 这时会发现常用结论：
 
-$$V_{GX}>V_{TH}$$ 
+$$V_{GX}>V_{TH} 
+$$ 
 
 时沟道反型，其中 $X$ 是沟道的任意位置。
+
+作图方法：两个要素： $V_{FB}$ 和源体净电压差
